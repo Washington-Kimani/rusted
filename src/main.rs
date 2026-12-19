@@ -1,7 +1,9 @@
-fn main() {
-    let age = 23;
-    let reference = &age;
+mod functions;
+mod loops;
 
-    println!("{}", age);
-    println!("{}", reference);
+fn main () {
+    let l = loops::looper();
+    let f = functions::interproduct(10,20,30);
+    print!("{f}");
+    print!("{:?}", l);
 }
